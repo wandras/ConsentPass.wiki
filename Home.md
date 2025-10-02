@@ -59,6 +59,9 @@ console.log(consents);
 ```javascript
 let functionalConsent = wa.consentPass.getConsent('FUNCTIONAL');
 console.log(functionalConsent); // true / false / undefined
+
+let targetingConsent = wa.consentPass.getConsentByCode('C0004');
+console.log(targetingConsent); // true / false / undefined
 ```
 
 ### Get consent codes and types
